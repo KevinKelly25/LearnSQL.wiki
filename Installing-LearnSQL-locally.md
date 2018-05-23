@@ -7,7 +7,7 @@ Step 1: Install postgreSQL, should work with all versions but tested with 9.6
 * Create a Database named WCDB
 
 Step 2: Connect to the WCDB database
-* This can be achieved with: C:\"Program Files"\PostgreSQL\9.6\bin\psql.exe -U postgres -d classdbtest
+* This can be achieved with: C:\"Program Files"\PostgreSQL\9.6\bin\psql.exe -U postgres -d WCDB
 * Change root if necessary, depending on installation folder
 
 Step 3: Run the db prep scripts with (will have to change file path to match your own)
