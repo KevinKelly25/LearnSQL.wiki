@@ -23,9 +23,6 @@ Step 6: type and then enter:
 * npm install
 
 Step 7: type and then enter:
-* npm install supervisor@0.11.0 -g
-
-Step 8: type and then enter:
 * npm start
 
-Step 9: go to http://localhost:3000/ and the web server should be running properly
+Step 8: go to http://localhost:3000/ and the web server should be running properly
