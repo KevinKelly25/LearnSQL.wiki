@@ -9,3 +9,5 @@ This is a list of node.js modules used to create the website (need to link to fo
 * jwt - json web token
 * bcrypt - for encryption
 * express application generator
+* nodemon
+* gulp
