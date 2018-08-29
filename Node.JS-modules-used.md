@@ -1,13 +1,25 @@
-This is a list of node.js modules used to create the website (need to link to for each module's home page if it has one)
-* Express - Server
-* PG - Postgres module
-* Lodash - Provides many utility functions
-* body-parse - parses incoming bodies in middleware. Might need to replace with another since it does not handle multipart bodies
-* Expect - for testing
-* Supertest - for testing
-* Validator - validates data
-* jwt - json web token
-* bcrypt - for encryption
-* express application generator
-* nodemon
-* gulp
+This is a list of node.js modules used to create the website
+* express - https://www.npmjs.com/package/express
+* pg - https://www.npmjs.com/package/pg (will be removed)
+* body-parse - https://www.npmjs.com/package/body-parser
+* bcrypt - https://www.npmjs.com/package/bcrypt (will be removed)
+* nodemon - https://www.npmjs.com/package/nodemon
+* gulp - https://www.npmjs.com/package/gulp
+* angular-datatables - https://www.npmjs.com/package/angular-datatables
+* bcryptjs - https://www.npmjs.com/package/bcryptjs/v/0.7.6
+* bootstrap - https://www.npmjs.com/package/bootstrap
+* crypto-random-string - https://www.npmjs.com/package/crypto-random-string
+* datatables - https://www.npmjs.com/package/datatables
+* dotenv - https://www.npmjs.com/package/dotenv
+* font-awesome - https://www.npmjs.com/package/font-awesome
+* fs - https://www.npmjs.com/package/fs
+* jquery - https://www.npmjs.com/package/jquery
+* nodemailer - https://www.npmjs.com/package/nodemailer
+* passport - https://www.npmjs.com/package/passport
+* passport-local - https://www.npmjs.com/package/passport-local
+* pg-promise - https://www.npmjs.com/package/pg-promise
+* popper.js - https://www.npmjs.com/package/popper
+* serve-favicon - https://www.npmjs.com/package/serve-favicon
+* uniqid - https://www.npmjs.com/package/uniqid
+* util - https://www.npmjs.com/package/util
+* winston - https://www.npmjs.com/package/winston
