@@ -11,6 +11,10 @@ This is a checklist of automated and manual tests that need to be run for each P
 - [ ] Add/remove classes
 - [ ] Check class and student lists
 - [ ] Go into database and check that all access privileges are restored and above tests are shown in the database
+### Teacher
+- [ ] Join classes
+- [ ] Check class and student tables
+- [ ] Go into database and check that above tests are shown in the database
 ### Questions
 - [ ] Make sure that on `select.html` the correct and wrong answer to questions gives correct response
 ### Logging
