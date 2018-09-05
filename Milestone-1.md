@@ -7,43 +7,50 @@ Please add tasks to lists in appropriate section. If a list or a section does no
 ### Bootstrap Conversion
 The following sections already exist and need to be converted to bootstrap. Also all future pages will be based on bootstrap
 
-- [ ] Home Section --**Kelly**
-- [ ] Learn Section
-- [ ] Workshop Section
-- [ ] Profile Section
+- [x] Home Section -- **Kelly**
+- [x] Learn Section -- **Torres**
+- [ ] ~~Workshop Section~~ -- _Will be pushed to a future milestone_
+- [ ] ~~Quiz Section~~ -- _Will be pushed to a future milestone_
+- [x] Profile Section -- **Innaco**
 
 ### User login 
 
-- [ ] User authentication and session persistence -- **Kelly**
-- [ ] User Database -- **Kelly**
-- [ ] User roles (Student, Teacher, Admin) -- **Kelly**
+- [x] User authentication and session persistence -- **Kelly**
+- [x] User Database -- **Kelly**
+- [x] User roles (Student, Teacher, Admin) -- **Kelly**
 
-### Workshop Section 
+### ~~Workshop Section~~
 
-- [ ] ClassDB database for each class
+- [ ] ClassDB schemas for each class
 - [ ] Secure Login
 - [ ] CMD console emulator
 - [ ] File System
 - [ ] Backups
 
-### Contact Page
-
-- [ ] Contact Form
-- [ ] Support Email
-
-### Quiz Section
+### ~~Quiz Section~~
 
 - [ ] Large variety of questions
 - [ ] Selectable topics
 
-### Learn Section
+### Contact Page
+
+- [x] Contact Form -- **Torres**
+- [x] Support Email -- **Torres**
+
+### ~~Learn Section~~
 
 - [ ] Update Content for all pages
-- [ ] Remove and watch out for plagiarism 
+- [ ] Remove and watch out for plagiarism
+
+
+### Student Section
+
+- [ ] Display enrolled classes -- **Torres**
+- [ ] Enroll in classes -- **Torres and Kelly**
 
 ### Admin Section
 
-- [ ] Making ClassDB databases for classes
+- [ ] Making ClassDB schemas for classes
 - [ ] Adding teachers/students to classes
 
 ### Teacher Section
@@ -54,6 +61,7 @@ The following sections already exist and need to be converted to bootstrap. Also
 ### Help Section
 
 - [ ] Add documentation on how each section of the website works focusing heavily on workshop and related sections
+- [x] Documentation to aid local installation -- **Innaco**
 
 ### Security
 
