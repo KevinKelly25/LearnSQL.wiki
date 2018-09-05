@@ -1,4 +1,4 @@
-###Class Section
+### Class Section
 
 The class section is broken down in 5 pages. Each performing a specific functionality but all interrelated and connected. The flowchart below gives a visual overview of how all the pages interconnect. 
 
