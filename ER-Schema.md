@@ -1,2 +1,1 @@
-
-![](/KevinKelly25/LearnSQL/blob/dev/docs/learnSQL-ERSchema.html)
+![](https://github.com/KevinKelly25/LearnSQL/blob/dev/docs/learnSQL-ERSchema.html)
