@@ -6,11 +6,11 @@ Topics which are struck-through have either been moved to a future checkpoint or
 The following sections need to be converted to Bootstrap. Also all future pages will be based on Bootstrap
 
 - [x] Home Section -- **Kelly**
-- [x] Learn Section -- **Torres**
 - [x] Student Control Panel -- **Torres**
 - [x] Teacher Control Panel -- **Kelly**
 - [x] Admin Control Panel -- **Kelly**
 - [x] Profile Section -- **Innaco**
+- [x] Learn Section -- **Torres**
 - [ ] ~~Workshop Section~~
 - [ ] ~~Quiz Section~~
 
@@ -19,37 +19,47 @@ The following sections need to be converted to Bootstrap. Also all future pages 
 - [x] User authentication and session persistence -- **Kelly**
 - [x] User Database -- **Kelly**
 - [x] User roles (Student, Teacher, Admin) -- **Kelly**
+- [x] Forgot and reset password functionality -- **Kelly**
 
 ### Contact Page
 
 - [x] Contact Form -- **Torres**
 - [x] Support Email -- **Torres**
 
+### Profile Page
+
+- [x] Display user information -- **Innaco**
+
 ### Student Section
 
-- [ ] Display enrolled classes -- **Torres**
-- [ ] Enroll in classes -- **Torres and Kelly**
+- [x] Display enrolled classes -- **Torres**
+- [x] Enroll in classes -- **Torres and Kelly**
 
 ### Admin Section
 
-- [x] Making ClassDB schemas for classes -- **Kelly**
-- [x] Adding teachers/students to classes -- **Kelly**
 - [x] Unit tests to check core functionality -- **Kelly**
 
 ### Teacher Section
 
-- [x] Add/drop classes -- **Kelly**
-- [x] Add/drop students -- **Kelly**
+- [x] Making ClassDB schemas for classes -- **Kelly**
+- [x] Add students, classes and teachers -- **Kelly**
 
-### Help Section
+### Documentation Section
 
-- [ ] ~~Add documentation on how each section of the website works, focusing heavily on Workshop and related sections~~
-- [x] Documentation to aid local installation -- **Innaco**
+- [ ] ~~Add documentation on how each section of the website works, focusing heavily on Workshop and related sections~~.
+- [x] Standardize code and comment formatting -- **Kelly**
+- [x] Guide to aid local installation -- **Innaco**
+- [x] ER diagram -- **Kelly**
 
 ### Security
 
 - [x] Using Passport.js to salt and hash user passwords -- **Kelly**
 - [x] User account verification through e-mail -- **Kelly and Torres**
+
+### ~~Learn Section~~
+
+- [ ] Update Content for all pages
+- [ ] Remove and watch out for plagiarism
 
 ### ~~Workshop Section~~ 
 
@@ -63,10 +73,3 @@ The following sections need to be converted to Bootstrap. Also all future pages 
 
 - [ ] Large variety of questions
 - [ ] Selectable topics
-
-### ~~Learn Section~~
-
-- [ ] Update Content for all pages
-- [ ] Remove and watch out for plagiarism
-
-
