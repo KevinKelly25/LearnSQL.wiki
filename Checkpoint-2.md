@@ -9,7 +9,7 @@ This page lists the goals and tasks for LearnSQL Checkpoint C2. Tasks completed 
 - [ ] The Semantic UI stylesheet uses conflicting font sizes compared to other pages which do not include this stylesheet.
 - [ ] Some navigation tabs are missing from certain pages.
 - [ ] If a user manually navigates to `http://localhost:3000/views/`, an unstyled version of the homepage is displayed.
-- [ ] If a user manually navigates to a page without logging in, the page is displayed without content. Without user login, the server should redirect to an error page.
+- [ ] If a user manually navigates to a page requiring authorization without logging in, the page is displayed without content. Without user login, the server should redirect to an error page.
 
 ### Back-end Bugs
 - [ ] On the `contact.html` page, if a user submits the form without entering content in each textbox, an e-mail is still sent. Initially an error is displayed which acknowledges this, but after a few seconds, the e-mail sends.
