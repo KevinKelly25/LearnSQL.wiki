@@ -12,9 +12,8 @@ This page lists the goals and tasks for LearnSQL Checkpoint C2. Tasks completed 
 - [ ] If a user manually navigates to a page requiring authorization without logging in, the page is displayed without content. Without user login, the server should redirect to an error page.
 
 ### Back-end Bugs
-- [ ] On the `contact.html` page, if a user submits the form without entering content in each textbox, an e-mail is still sent. Initially an error is displayed which acknowledges this, but after a few seconds, the e-mail sends.
+- [ ] On the `contact.html` page, if a user submits the form without entering content in each textbox, an e-mail is still sent. Initially an error is displayed which acknowledges this, but after a few seconds, the e-mail sends. **Summary Confusing, simplify and make issue**
 - [ ] Alert messages need proper formatting and content.
-- [ ] Add and revise current administrator unit tests
 
 ### Class Section
 - [ ] Make it possible to edit class info
@@ -32,7 +31,8 @@ For better portability and performance we have decided to move as many functions
 
 ### Login
 - [ ] Verification tokens for forgotPassword and EmailVerification should be considered invalid after a specified amount of time. Consider making configuration file for this and similar attributes. [Issue #43](https://github.com/KevinKelly25/LearnSQL/issues/43)
-- [ ] Add Forgot Username
+- [ ] Add Forgot Username [Issue #44](https://github.com/KevinKelly25/LearnSQL/issues/44)
 
-### Unit Tests
-- [ ] Develop Unit tests for any the SQL functions created [Issue 14](https://github.com/KevinKelly25/LearnSQL/issues/14)
+### Tests
+- [ ] Develop Unit tests for any the SQL functions created. [Issue 14](https://github.com/KevinKelly25/LearnSQL/issues/14)
+- [ ] Develop Load test to see how the webapp/db reacts under load. [Issue #34](https://github.com/KevinKelly25/LearnSQL/issues/34)
