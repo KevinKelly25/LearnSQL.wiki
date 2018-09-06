@@ -8,7 +8,7 @@ This page lists the goals and tasks for LearnSQL Checkpoint C2. Tasks completed 
 - [ ] Some buttons which link to pages return an HTTP error 404.
 - [ ] The Semantic UI stylesheet uses conflicting font sizes compared to other pages which do not include this stylesheet.
 - [ ] Some navigation tabs are missing from certain pages.
-- [ ] If a user manually navigates to `http://localhost:3000/views/`, An unstyled version of the homepage is displayed.
+- [ ] If a user manually navigates to `http://localhost:3000/views/`, an unstyled version of the homepage is displayed.
 - [ ] If a user manually navigates to a page without logging in, the page is displayed without content. Without user login, the server should redirect to an error page.
 
 ### Back-end Bugs
