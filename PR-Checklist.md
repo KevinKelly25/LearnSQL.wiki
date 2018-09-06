@@ -19,3 +19,6 @@ This is a checklist of automated and manual tests that need to be run for each P
 - [ ] Make sure that on `select.html` the correct and wrong answer to questions gives correct response
 ### Logging
 - [ ] Check to make sure no errors that were not expected were thrown
+
+### Style Test
+- [ ] Run the style check with ESLint for AirBnB style guide enforcement with `npm run pretest`
