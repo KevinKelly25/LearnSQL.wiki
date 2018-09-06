@@ -14,6 +14,21 @@ This page lists the goals and tasks for LearnSQL Checkpoint C2. Tasks completed 
 ### Back-end Bugs
 - [ ] On the `contact.html` page, if a user submits the form without entering content in each textbox, an e-mail is still sent. Initially an error is displayed which acknowledges this, but after a few seconds, the e-mail sends.
 - [ ] Alert messages need proper formatting and content.
-- [ ] Allow users to edit their personal information on the `profile.html`
 - [ ] Add and revise current administrator unit tests
 
+### Class Section
+- [ ] Make it possible to edit class info
+- [ ] Connect `teacherClass.html` and `studentClass.html` to `tables.html`
+
+### Profile Section
+- [ ] Make it possible to edit user information 
+
+### Move Some Node.js Functions to DB
+For better portability and performance we have decided to move as many functions as possible to the LearnSQL database. To do this we will have to find the best methods of creating a manipulating multiple databases. Also, for security we will have to decide how we will do hashing and comparing of hashed values. 
+- [ ] Create Class
+- [ ] Drop Class
+- [ ] Add Student
+- [ ] Create User
+
+### Login
+- [ ] Verification tokens for forgotPassword and EmailVerification should be considered invalid after a specified amount of time. Consider making configuration file for this and similar attributes
