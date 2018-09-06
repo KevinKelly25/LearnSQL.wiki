@@ -31,4 +31,8 @@ For better portability and performance we have decided to move as many functions
 - [ ] Create User
 
 ### Login
-- [ ] Verification tokens for forgotPassword and EmailVerification should be considered invalid after a specified amount of time. Consider making configuration file for this and similar attributes
+- [ ] Verification tokens for forgotPassword and EmailVerification should be considered invalid after a specified amount of time. Consider making configuration file for this and similar attributes. [Issue #43](https://github.com/KevinKelly25/LearnSQL/issues/43)
+- [ ] Add Forgot Username
+
+### Unit Tests
+- [ ] Develop Unit tests for any the SQL functions created [Issue 14](https://github.com/KevinKelly25/LearnSQL/issues/14)
