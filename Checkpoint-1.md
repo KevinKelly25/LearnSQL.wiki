@@ -49,7 +49,9 @@ The following sections need to be converted to Bootstrap. Also all future pages 
 - [ ] ~~Add documentation on how each section of the website works, focusing heavily on Workshop and related sections~~.
 - [x] Standardize code and comment formatting -- **Kelly**
 - [x] Guide to aid local installation -- **Innaco**
+- [x] Define Node.js modules currently used -- **Kelly and Innaco**
 - [x] ER diagram -- **Kelly**
+- [x] Class Section Overview flowchart -- **Kelly**
 
 ### Security
 
@@ -59,7 +61,7 @@ The following sections need to be converted to Bootstrap. Also all future pages 
 ### ~~Learn Section~~
 
 - [ ] Update Content for all pages
-- [ ] Remove and watch out for plagiarism
+- [ ] Be aware of and remove plagiarism
 
 ### ~~Workshop Section~~ 
 
