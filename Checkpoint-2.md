@@ -12,7 +12,7 @@ This page lists the goals and tasks for LearnSQL Checkpoint C2. Tasks completed 
 - [ ] If a user manually navigates to a page requiring authorization without logging in, the page is displayed without content. Without user login, the server should redirect to an error page.
 
 ### Back-end Bugs
-- [ ] On the `contact.html` page, if a user submits the form without entering content in each textbox, an e-mail is still sent. Initially an error is displayed which acknowledges this, but after a few seconds, the e-mail sends. **Summary Confusing, simplify and make issue**
+- [ ] On the `contact.html` page, when the submit button is clicked, an email is sent regardless of whether the user filled in all of the fields.
 - [ ] Alert messages need proper formatting and content.
 
 ### Class Section
