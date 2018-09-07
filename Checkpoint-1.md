@@ -55,7 +55,7 @@ The following sections need to be converted to Bootstrap. Also all future pages 
 
 ### Security
 
-- [x] Using Passport.js to salt and hash user passwords -- **Kelly**
+- [x] Using Passport.js, bcryptjs and crypto-random-string to salt and hash user passwords -- **Kelly**
 - [x] User account verification through e-mail -- **Kelly and Torres**
 
 ### ~~Learn Section~~
