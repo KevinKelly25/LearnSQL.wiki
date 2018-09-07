@@ -10,9 +10,10 @@ This page lists the goals and tasks for LearnSQL Checkpoint C2. Tasks completed 
 - [ ] Some navigation tabs are missing from certain pages.
 - [ ] If a user manually navigates to `http://localhost:3000/views/`, an unstyled version of the homepage is displayed.
 - [ ] If a user manually navigates to a page requiring authorization without logging in, the page is displayed without content. Without user login, the server should redirect to an error page.
+- [ ] Any pages which use AngularJS do not display or function correctly in Internet Explorer 11. [Issue: #59](https://github.com/KevinKelly25/LearnSQL/issues/59)
 
 ### Back-end Bugs
-- [ ] On the `contact.html` page, when the submit button is clicked, an email is sent regardless of whether the user filled in all of the fields.
+- [ ] On the `contact.html` page, when the submit button is clicked, an email is sent regardless of whether the user filled in all of the fields. [Issue: #72](https://github.com/KevinKelly25/LearnSQL/issues/72)
 - [ ] Alert messages need proper formatting and content.
 
 ### Class Section
