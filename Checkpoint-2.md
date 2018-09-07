@@ -24,8 +24,9 @@ This page lists the goals and tasks for LearnSQL Checkpoint C2. Tasks completed 
 ### Profile Section
 - [ ] Make it possible to edit user information 
 
-### Move Some Node.js Functions to DB
-For better portability and performance we have decided to move as many functions as possible to the LearnSQL database. To do this we will have to find the best methods of creating and manipulating multiple databases. Also, for security we will have to decide how we will do hashing and comparing of hashed values. 
+### Move Some Node.js Functions to DB and DB issues
+For better portability and performance we have decided to move as many functions as possible to the LearnSQL database. To do this we will have to find the best methods of creating and manipulating multiple databases. Also, for security we will have to decide how we will do hashing and comparing of hashed values.
+- [ ] Use Schema qualifiers before each function and table. For example `userdata_t` should be `LearnSQL.userdata_T`
 - [ ] Create Class
 - [ ] Drop Class
 - [ ] Add Student
