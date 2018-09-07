@@ -1,5 +1,5 @@
-This page lists the goals and tasks for LearnSQL Checkpoint C2. Tasks completed in this checkpoint contribute to second release of LearnSQL with the primary goal of resolving front-end and back-end bugs.
-
+This page lists the goals and tasks for LearnSQL Checkpoint C2. Tasks completed in this checkpoint contribute to second release of LearnSQL with the primary goal of resolving bugs. New features and enhancements to existing functionality will be of secondary focus.
+## Bugs
 ### Front-end Bugs
 - [ ] When registering a new account, if a user presses <kbd>Enter</kbd> instead of `Register`, the following error message appears: `User Or Password Is Incorrect`. [Issue: #55](https://github.com/KevinKelly25/LearnSQL/issues/55) 
 - [ ] The navbar on some of the pages does not collapse when the size of the browser window is resized down.
@@ -16,8 +16,9 @@ This page lists the goals and tasks for LearnSQL Checkpoint C2. Tasks completed 
 - [ ] On the `contact.html` page, when the submit button is clicked, an email is sent regardless of whether the user filled in all of the fields. [Issue: #72](https://github.com/KevinKelly25/LearnSQL/issues/72)
 - [ ] Alert messages need proper formatting and content.
 
+## New Features and Other Enhancements
 ### Class Section
-- [ ] Make it possible to edit class info
+- [ ] Make it possible to edit class information
 - [ ] Connect `teacherClass.html` and `studentClass.html` to `tables.html`
 
 ### Profile Section
