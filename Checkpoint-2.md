@@ -31,6 +31,8 @@ For better portability and performance we have decided to move as many functions
 - [ ] Drop Class
 - [ ] Add Student
 - [ ] Create User
+- [ ] Login
+- [ ] Get Classes
 
 ### Login
 - [ ] Verification tokens for forgotPassword and EmailVerification should be considered invalid after a specified amount of time. Consider making configuration file for this and similar attributes. [Issue #43](https://github.com/KevinKelly25/LearnSQL/issues/43)
