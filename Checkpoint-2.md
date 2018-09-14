@@ -30,7 +30,7 @@ For better portability and performance we have decided to move as many functions
 - [ ] Create Class [Issue: #79](https://github.com/KevinKelly25/LearnSQL/issues/79)
 - [ ] Drop Class [Issue: #79](https://github.com/KevinKelly25/LearnSQL/issues/79)
 - [ ] Add Student [Issue: #81](https://github.com/KevinKelly25/LearnSQL/issues/81)
-- [ ] Create User [Issue: #81](https://github.com/KevinKelly25/LearnSQL/issues/81)
+- [ ] Create User [Issue: #82](https://github.com/KevinKelly25/LearnSQL/issues/82)
 - [ ] Login [Issue: #82](https://github.com/KevinKelly25/LearnSQL/issues/82)
 - [ ] Get Classes [Issue: #79](https://github.com/KevinKelly25/LearnSQL/issues/79)
 
