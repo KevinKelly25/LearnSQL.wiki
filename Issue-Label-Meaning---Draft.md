@@ -2,7 +2,7 @@
 
 The following table contains the meaning of each label. For every issue there can be multiple attributes but there should not be any duplicate attributes.
 
-_This table was taken and modified by the work done by: Kevin Kelly, Justin Grabowski, and Mathew Chastain. _
+_This table was taken and modified by the work done by: Kevin Kelly, Justin Grabowski, and Mathew Chastain._
 
 | Attribute   | Value          | Definition                                                                                    |
 |-------------|----------------|-----------------------------------------------------------------------------------------------|
@@ -26,6 +26,6 @@ _This table was taken and modified by the work done by: Kevin Kelly, Justin Grab
 | status      | active         | Response is in progress                                                                       |
 | status      | on hold        | Response is not currently in progress                                                         |
 | status      | closed         | No further action is planned                                                                  |
-| type        | enhancement    |                                                                                               |
-| type        | epic           |                                                                                               |
-| type        | bug            |                                                                                               |
+| type        | enhancement    | An issue that is adding features rather then fixing bug                                                                                              |
+| type        | epic           | An issue that is a Zenhub Epic                                                                                             |
+| type        | bug            | An issue that is fixing problem within the repository                                                                                               |
