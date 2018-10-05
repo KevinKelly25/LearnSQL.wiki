@@ -1,5 +1,3 @@
-# Issue Label Meaning - Draft
-
 The following table contains the meaning of each label. For every issue there can be multiple attributes but there should not be any duplicate attributes.
 
 _This table was taken and modified by the work done by: Kevin Kelly, Justin Grabowski, and Mathew Chastain._
