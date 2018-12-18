@@ -1,4 +1,4 @@
-This page lists the goals and tasks for LearnSQL Checkpoint C1. Tasks completed in this checkpoint contribute to first release of LearnSQL with the primary goal of setting base functionality.
+This page lists the goals and tasks for LearnSQL Milestone M1. Tasks completed in this checkpoint contribute to first release of LearnSQL with the primary goal of setting base functionality.
 
 Topics which are struck-through have either been moved to a future checkpoint or have been deprecated.
 
