@@ -1,5 +1,5 @@
 ## Introduction
-Thw Workshop provides the ability for users to write queries and run them against schemas which they have access to. The database will send its response back to the user in a tabular format where applicable.
+The Workshop provides the ability for users to write queries and run them against schemas which they have access to. The database will send its response back to the user in a tabular format where applicable.
 
 ## Using the UI
 The user interface is comprised of two `textarea` sections, a command history log on top and the query composer on the bottom. The user can select the language based on the type of request they intend to send to their class's database. The `SQL` button is assumed by default and should be used when sending most DDL, DML, DCL and TCL queries. The `PL/pgSQL` button must be selected if the input from the user utilizes procedural extensions, so it is parsed correctly. As expected, this option must be selected when writing functions and triggers. The user should be able to write multiple queries in the query composer `textarea` and they will be individually executed in order.
